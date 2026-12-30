@@ -1,27 +1,35 @@
 # Circuit vision
 
-The tide is out. A fleet of three-wheeled wind racers rolls onto the exposed seabed. The starter drops a flag and a dozen sails snap tight at once. For the next few minutes the road belongs to whoever can read the wind.
+You're on the outside of the last bend. Your friend is on the racing line. There's just enough room between the two of you for a third driver to come down the stairs.
 
-See the [design brief](docs/design.md) for the first playtest.
+For the next few minutes everybody in the call wants to know where those stairs begin.
+
+## A travelling race
+
+Every town builds a course for the same travelling race. The mechanics roll the little machines off a train in the morning. By lunchtime the baker has painted a starting grid across the square. In the evening the whole hillside lights up to watch the finish.
+
+Take the same scuffed enamel bodywork, brass catches, and big rubber tyres from town to town. Let the local engineers have an opinion. On a stretch of exposed seabed they fit a folding sail. In the mountains they fit a hook that can catch the uphill cable. At the night market they insist that the winning team must bring back a bowl of soup.
+
+The vehicle should feel like yours the first time you turn the wheel on a new course. What you can get away with there takes a little longer to learn.
 
 ## Learn a bend by feel
 
-Brake late, let the rear wheel slide and snap the sail open as the nose points down the straight. Get it right and the little chassis lifts onto two wheels. You can hear the change in speed before you glance at the dial.
+Brake late, let the rear wheels slide, straighten up, and feel the tyres bite. Hear the pitch of the motor rise before you glance at the dial. Even an empty road should be worth another lap.
 
-The first time around, the striped posts show you where to turn. On the second lap you notice a string of flags above a narrow ramp. By the third you're taking the ramp sideways to catch the gust.
+Striped posts show you the way on your first visit. On the second lap you notice the flags above the rooftops. By the third you're taking a ramp sideways to reach a narrow landing. If you miss, you should be able to see where you went wrong and get moving again.
+
+Keep the horizon steady when the machine leans. A player in the middle of a pack needs to see the next bend through the sparks.
 
 ## A fair chance to spoil a lead
 
-Falling behind should open up a new choice. A stronger gust might carry you over the sandbar, if you can hold the line. An item might buy a shortcut or force the leader to choose between a shield and a faster exit.
+An item should make its owner think about where to use it. A spring can clear a broken bridge, throw a rival off a good line, or buy a teammate time to catch up.
 
-The person in front should see trouble coming and have a chance to answer. A clean lap should count. Leave enough road between incidents to get back up to speed. Being bumped once is funny. Spending the next ten seconds watching everyone else race wears thin.
+Give a trailing player a way back into the race that takes nerve. Give the leader a warning and a chance to answer. Being bumped once is funny. Spending the next ten seconds watching everyone else race wears thin.
 
-## Everything moves with the weather
-
-Race past salt pans, suspended ferries and a harbour where the fishing boats sit high on their keels. Enamel panels flash in the sun. Stitched sails strain at their seams. The wind that fills them also bends the grass, lifts the spray and turns the gauges above the track.
-
-Let the machines lean and the streamers whip across the sky. Keep the horizon steady. A player should be able to pick out a small opening in a crowd without losing sight of the next bend.
+Sometimes the pack is trying to beat you to a line. Sometimes a friend is waiting on the other side of a jump to take the baton. On a little floodlit square with no finish line at all, keeping a crown for ten more seconds might feel like the longest straight in the world.
 
 ## The line
 
-Two friends reach the finish side by side. Give them a beat to see the front wheels cross, then show the gap. A fraction of a second should mean the same thing on both screens. Keep everyone together for the return race while the argument about that last corner is still going.
+Two friends arrive side by side. Give them a beat to see the front wheels cross, then show the gap. A fraction of a second should mean the same thing on both screens. Keep everyone together in the party while the argument about that last corner is still going.
+
+See the [course concepts](docs/design.md) for the first experiments.

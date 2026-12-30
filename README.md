@@ -1,7 +1,7 @@
 # Circuit
 
-An arcade racer set on tidal flats.
+An arcade racing game about fast little machines, close calls, and outrageous shortcuts. Race friends on a mountain railway, carry a relay baton across the rooftops, or unfold a sail on the tidal flats.
 
-Preproduction. There is no playable build yet. [GameLobby](https://github.com/tumbletoad/gamelobby) will supply the party and match lifecycle. See the [design brief](docs/design.md) for the first playtest.
+Circuit is in preproduction. There's no playable build yet. [GameLobby](https://github.com/tumbletoad/gamelobby) will bring the party together and let it choose a course and its rules.
 
-Read the [vision](VISION.md). Licensed under [MIT](LICENSE).
+Read the [vision](VISION.md) and [course concepts](docs/design.md). Licensed under [MIT](LICENSE).

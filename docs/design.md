@@ -1,5 +1,33 @@
-# First playtest
+# Courses to try
 
-Race three laps around a drained harbor. A wide bend teaches sail timing. A narrow ramp saves distance at the cost of exposure. A wind pocket gives trailing drivers an opportunity to close the gap. A shield can deflect one gust.
+Each course brings its own rules, scenery, and local machinery. Keep steering, drifting, item use, and recovery familiar across the tour. Let the party choose its next stop in GameLobby.
 
-Test a side-by-side finish from two browsers. Record the order at the line, lap times, item use and corrections. Check that the results agree before returning to the party.
+## Low Water
+
+Start with three laps around a drained harbour. A wide bend teaches sail timing. A narrow ramp saves distance at the cost of exposure. A wind pocket gives trailing drivers an opportunity to close the gap. A shield can deflect one gust.
+
+Drive the straight without an item, then try the risky line with a gust. A clean lap should count. The weather should be readable from the flags and the water.
+
+## The Rack Railway
+
+Race downhill through alpine cuttings in a point-to-point sprint. An uphill cable can pull a driver across a ravine. Release early to land on the road, or hold on for a narrow line through the station.
+
+Compare the times for a cautious descent and a successful shortcut. Check that missing the cable leaves a route back into the race.
+
+## Night Market
+
+A team relay runs along rooftops above a crowded hillside. Carry a bowl of soup to the next rider. Keep the bowl steady for a clean handoff, or risk a jump and a spill. A teammate can open a shortcut by ringing a shop bell.
+
+Try uneven teams and a last-second handoff. Give every driver useful work between turns.
+
+## Switchyard
+
+A circular freight yard hosts a game of keep-away. Take the brass crown and keep moving while the other drivers try to knock it loose. Rotating bridges change which routes meet. Holding time decides the winner.
+
+Watch for a safe hiding place, an endless chase, or a driver who gets trapped after a collision.
+
+## What stays with the party
+
+A course can add a vehicle attachment or an objective without changing the controls for every race. GameLobby shows the course, team arrangement, settings, and final standings.
+
+Test a side-by-side finish from two browsers. Record the order at the line, split times, item use, and corrections. Check control time and handoffs on courses that use them. Compare both screens before changing courses.
