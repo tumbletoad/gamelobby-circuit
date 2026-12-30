@@ -16,7 +16,7 @@ The spring on the lower road lets a trailing driver jump over the tracks. Land o
 
 ## Night Market
 
-A team relay runs along rooftops above a crowded hillside. Carry a bowl of soup to the next rider. Keep the bowl steady for a clean handoff, or risk a jump and a spill. A teammate can open a shortcut by ringing a shop bell.
+A team relay runs along rooftops above a crowded hillside. Carry a bowl of soup to the next rider. From the handoff point your teammate can lower a striped shop awning into a ramp. Take the long way round to keep the bowl steady, or line up the jump across the alley and risk a spill.
 
 Save a clip-on lid for the bumpiest alley or lend it to a teammate facing a difficult landing. Try uneven teams and a last-second handoff. Give every driver useful work between turns.
 
