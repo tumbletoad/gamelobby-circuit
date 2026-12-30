@@ -26,7 +26,7 @@ An item should make its owner think about where to use it. A spring can clear a 
 
 Give a trailing player a way back into the race that takes nerve. Give the leader a warning and a chance to answer. Being bumped once is funny. Spending the next ten seconds watching everyone else race wears thin.
 
-Sometimes the pack is trying to beat you to a line. Sometimes a friend is waiting on the other side of a jump to take the baton. On a little floodlit square with no finish line at all, keeping a crown for ten more seconds might feel like the longest straight in the world.
+Sometimes the pack is trying to beat you to a line. Sometimes a friend is waiting on the other side of a jump with both hands out for the soup. On a little floodlit square with no finish line at all, keeping a crown for ten more seconds might feel like the longest straight in the world.
 
 ## The line
 
