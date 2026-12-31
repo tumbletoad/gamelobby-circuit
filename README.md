@@ -1,7 +1,7 @@
 # Circuit
 
-An arcade racing game about fast little machines and well-timed items. Bounce over a mountain railway on a spring, carry a bowl of soup across the rooftops, or unfold a sail on the tidal flats.
+You find a shortcut with one lap to go. Can you take it without showing the whole pack how?
 
-Circuit is in preproduction. There's no playable build yet. The party will choose a course in [GameLobby](https://github.com/tumbletoad/gamelobby). Each course brings its own rules.
+Circuit is an arcade racing game in early design for [GameLobby](https://github.com/tumbletoad/gamelobby). A new course can change the rules as well as the route. There's no playable build yet.
 
-Read the [vision](VISION.md) and [course concepts](docs/design.md). Licensed under [MIT](LICENSE).
+Read the [vision](VISION.md) and [four course sketches](docs/design.md). Licensed under [MIT](LICENSE).

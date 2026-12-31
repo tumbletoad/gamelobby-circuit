@@ -1,5 +1,7 @@
 # Circuit vision
 
+*This sketch explores one way a race could travel from town to town. The vehicles, setting and rules are still open.*
+
 You're on the outside of the last bend. Your friend is on the racing line. There's just enough room between the two of you for a third driver to come down the stairs.
 
 For the next few minutes everybody in the call wants to know where those stairs begin.
@@ -32,4 +34,4 @@ Sometimes the pack is trying to beat you to a line. Sometimes a friend is waitin
 
 Two friends arrive side by side. Give them a beat to see the front wheels cross, then show the gap. A fraction of a second should mean the same thing on both screens. Keep everyone together in the party while the argument about that last corner is still going.
 
-See the [course concepts](docs/design.md) for the first experiments.
+Try that finish on the downhill [Rack Railway](docs/design.md#the-rack-railway), or imagine what would happen on a course with no finish line.

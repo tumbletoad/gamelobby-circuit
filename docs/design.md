@@ -1,10 +1,10 @@
 # Courses to try
 
-Each course brings its own rules, scenery, and local machinery. Keep steering, drifting, item use, and recovery familiar across the tour. Let the party choose its next stop in GameLobby.
+How different could two races feel if steering, drifting and recovery stayed familiar? Here are four courses a party might choose between in GameLobby.
 
 ## Low Water
 
-Start with three laps around a drained harbour. A wide bend teaches sail timing. A narrow ramp saves distance at the cost of exposure. A wind pocket gives trailing drivers an opportunity to close the gap. A shield can deflect one gust.
+Race three laps around a drained harbour. A wide bend teaches sail timing. A narrow ramp saves distance at the cost of exposure. A wind pocket gives trailing drivers an opportunity to close the gap. A shield can deflect one gust.
 
 Drive the straight without an item, then try the risky line with a gust. A clean lap should count. The weather should be readable from the flags and the water.
 
